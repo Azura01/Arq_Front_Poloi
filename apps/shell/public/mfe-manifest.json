@@ -1,0 +1,20 @@
+{
+  "environment": "local",
+  "remotes": {
+    "catalog": {
+      "entry": "http://localhost:5174/remoteEntry.js",
+      "styles": ["http://localhost:5174/remoteEntry.css"],
+      "framework": "Vue 3"
+    },
+    "cart": {
+      "entry": "http://localhost:5175/remoteEntry.js",
+      "styles": ["http://localhost:5175/remoteEntry.css"],
+      "framework": "Svelte 5"
+    },
+    "account": {
+      "entry": "http://localhost:5176/remoteEntry.js",
+      "styles": [],
+      "framework": "Lit 3 (Web Components)"
+    }
+  }
+}

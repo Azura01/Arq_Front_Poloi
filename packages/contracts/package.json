@@ -1,0 +1,15 @@
+{
+  "name": "@novamarket/contracts",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Contratos públicos entre microfrontends: eventos tipados, bus de eventos y ciclo de vida (mount/update/unmount).",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./testing": "./src/testing.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json"
+  }
+}

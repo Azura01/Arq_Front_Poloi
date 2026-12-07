@@ -1,0 +1,15 @@
+name: MFE Carrito (Svelte)
+
+on:
+  push:
+    branches: [main]
+    paths: ['apps/mfe-cart/**', 'packages/**']
+  pull_request:
+    paths: ['apps/mfe-cart/**', 'packages/**']
+
+jobs:
+  pipeline:
+    uses: ./.github/workflows/_remote-pipeline.yml
+    with:
+      workspace: '@novamarket/mfe-cart'
+      app-dir: apps/mfe-cart

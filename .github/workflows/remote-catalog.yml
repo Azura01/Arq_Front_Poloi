@@ -1,0 +1,15 @@
+name: MFE Catálogo (Vue)
+
+on:
+  push:
+    branches: [main]
+    paths: ['apps/mfe-catalog/**', 'packages/**']
+  pull_request:
+    paths: ['apps/mfe-catalog/**', 'packages/**']
+
+jobs:
+  pipeline:
+    uses: ./.github/workflows/_remote-pipeline.yml
+    with:
+      workspace: '@novamarket/mfe-catalog'
+      app-dir: apps/mfe-catalog

@@ -1,0 +1,7 @@
+# Propiedad por dominio (ver docs/GOVERNANCE.md)
+/apps/shell/            @novamarket/plataforma
+/packages/              @novamarket/plataforma
+/.github/               @novamarket/plataforma
+/apps/mfe-catalog/      @novamarket/catalogo
+/apps/mfe-cart/         @novamarket/checkout
+/apps/mfe-account/      @novamarket/clientes

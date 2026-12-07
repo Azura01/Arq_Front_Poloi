@@ -1,0 +1,51 @@
+name: CI (plataforma)
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  quality:
+    name: Lint · Fitness · Typecheck · Tests · Build · Budget
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - name: Funciones de aptitud (fronteras y tokens)
+        run: npm run fitness
+      - run: npm run typecheck
+      - name: Pruebas unitarias, de componentes y de contrato
+        run: npm test
+      - run: npm run build
+      - name: Presupuesto de tamaño por despliegue
+        run: npm run fitness:budget
+
+  e2e:
+    name: End-to-end (integración de los 4 despliegues)
+    needs: quality
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npx playwright install --with-deps chromium
+      - run: npm run e2e
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: playwright-traces
+          path: test-results/

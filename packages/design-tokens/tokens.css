@@ -1,0 +1,68 @@
+/*
+ * NovaMarket Design Tokens v1.0.0
+ * Las custom properties atraviesan el Shadow DOM, así que también llegan a los
+ * Web Components (Lit) sin romper su encapsulamiento.
+ */
+:root {
+  /* Color */
+  --nm-color-bg: #f6f7fb;
+  --nm-color-surface: #ffffff;
+  --nm-color-surface-alt: #eef1f8;
+  --nm-color-text: #1b2033;
+  --nm-color-text-muted: #5b6275;
+  --nm-color-border: #dde1ec;
+  --nm-color-primary: #3b5bdb;
+  --nm-color-primary-hover: #2f4ac0;
+  --nm-color-primary-contrast: #ffffff;
+  --nm-color-accent: #f08c00;
+  --nm-color-success: #2b8a3e;
+  --nm-color-danger: #c92a2a;
+  --nm-color-focus: #74c0fc;
+  --nm-color-on-accent: #ffffff;
+  --nm-color-primary-tint: #dfe6fb;
+
+  /* Superficies de estado (fondos suaves para avisos, errores y badges) */
+  --nm-color-success-surface: #d3f9d8;
+  --nm-color-danger-surface: #fff5f5;
+  --nm-color-danger-border: #f1c0c0;
+  --nm-color-danger-pill: #ffe3e3;
+  --nm-color-warning-surface: #fff4e6;
+  --nm-color-warning-text: #a65b00;
+
+  /* Esqueletos de carga */
+  --nm-color-skeleton-base: #eceff5;
+  --nm-color-skeleton-highlight: #f6f7fb;
+
+  /* Tipografía */
+  --nm-font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --nm-font-size-sm: 0.875rem;
+  --nm-font-size-md: 1rem;
+  --nm-font-size-lg: 1.25rem;
+  --nm-font-size-xl: 1.75rem;
+  --nm-font-weight-regular: 400;
+  --nm-font-weight-bold: 650;
+
+  /* Espaciado (escala de 4px) */
+  --nm-space-1: 0.25rem;
+  --nm-space-2: 0.5rem;
+  --nm-space-3: 0.75rem;
+  --nm-space-4: 1rem;
+  --nm-space-6: 1.5rem;
+  --nm-space-8: 2rem;
+
+  /* Forma y elevación */
+  --nm-radius-sm: 6px;
+  --nm-radius-md: 10px;
+  --nm-radius-lg: 16px;
+  --nm-shadow-sm: 0 1px 2px rgb(16 24 40 / 6%), 0 1px 3px rgb(16 24 40 / 10%);
+  --nm-shadow-md: 0 4px 12px rgb(16 24 40 / 10%);
+
+  /* Movimiento */
+  --nm-transition: 150ms ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --nm-transition: 0ms;
+  }
+}

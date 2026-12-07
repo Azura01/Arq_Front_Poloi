@@ -1,0 +1,27 @@
+{
+  "name": "@novamarket/shell",
+  "version": "1.0.0",
+  "private": true,
+  "description": "App Shell (host) en React: layout, enrutamiento global, carga de microfrontends en runtime y resiliencia.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@novamarket/contracts": "*",
+    "@novamarket/design-tokens": "*",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-router": "^7.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/react": "^16.0.0",
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.0.0"
+  }
+}

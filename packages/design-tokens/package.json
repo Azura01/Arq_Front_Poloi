@@ -1,0 +1,9 @@
+{
+  "name": "@novamarket/design-tokens",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Tokens de diseño compartidos (CSS custom properties). Única fuente de verdad visual entre microfrontends.",
+  "exports": {
+    "./tokens.css": "./tokens.css"
+  }
+}

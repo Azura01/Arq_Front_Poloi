@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="Liberation Sans, Arial, Helvetica, sans-serif">
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1b2033"/></marker>
+  <marker id="ag" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#495057"/></marker>
+</defs>
+<rect width="1000" height="600" fill="#fff"/>
+<rect x="10" y="10" width="980" height="128" rx="12" fill="#f8f9fa" stroke="#495057" stroke-width="2.2" stroke-dasharray="7 5"/>
+<text x="26" y="36" font-size="16" font-weight="700" fill="#495057" text-anchor="start">Infraestructura · un origen (CDN) por equipo → despliegues independientes</text>
+<rect x="30" y="52" width="220" height="70" rx="10" fill="#edf2ff" stroke="#1c3d8f" stroke-width="2.2"/>
+<text x="140" y="82" font-size="16" font-weight="700" fill="#1c3d8f" text-anchor="middle">mfe-manifest.json</text>
+<text x="140" y="106" font-size="14" font-weight="400" fill="#495057" text-anchor="middle">URLs por ambiente</text>
+<rect x="270" y="52" width="220" height="70" rx="10" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2.2"/>
+<text x="380" y="82" font-size="16" font-weight="700" fill="#2b8a3e" text-anchor="middle">catalog/remoteEntry.js</text>
+<text x="380" y="106" font-size="14" font-weight="400" fill="#495057" text-anchor="middle">+ remoteEntry.css</text>
+<rect x="510" y="52" width="220" height="70" rx="10" fill="#fff0f6" stroke="#a61e4d" stroke-width="2.2"/>
+<text x="620" y="82" font-size="16" font-weight="700" fill="#a61e4d" text-anchor="middle">cart/remoteEntry.js</text>
+<text x="620" y="106" font-size="14" font-weight="400" fill="#495057" text-anchor="middle">+ remoteEntry.css</text>
+<rect x="750" y="52" width="220" height="70" rx="10" fill="#fff4e6" stroke="#d9480f" stroke-width="2.2"/>
+<text x="860" y="82" font-size="16" font-weight="700" fill="#d9480f" text-anchor="middle">account/remoteEntry.js</text>
+<text x="860" y="106" font-size="14" font-weight="400" fill="#495057" text-anchor="middle">estilos en Shadow DOM</text>
+<rect x="10" y="186" width="980" height="404" rx="12" fill="#f8f9fa" stroke="#495057" stroke-width="2.2"/>
+<text x="26" y="212" font-size="16" font-weight="700" fill="#495057" text-anchor="start">Navegador del usuario</text>
+<rect x="250" y="226" width="500" height="96" rx="12" fill="#edf2ff" stroke="#1c3d8f" stroke-width="2.2"/>
+<text x="500" y="254" font-size="19" font-weight="700" fill="#1c3d8f" text-anchor="middle">App Shell · React 19</text>
+<text x="500" y="280" font-size="15" font-weight="400" fill="#1b2033" text-anchor="middle">Router global · RemoteLoader (caché, timeout, reintento,</text>
+<text x="500" y="302" font-size="15" font-weight="400" fill="#1b2033" text-anchor="middle">validación del contrato) · Error Boundary · Toaster · /estado</text>
+<line x1="330" y1="226" x2="140" y2="124" stroke="#1b2033" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="500" y1="226" x2="380" y2="124" stroke="#1b2033" stroke-width="2" marker-end="url(#a)" stroke-dasharray="7 5"/>
+<line x1="500" y1="226" x2="620" y2="124" stroke="#1b2033" stroke-width="2" marker-end="url(#a)" stroke-dasharray="7 5"/>
+<line x1="640" y1="226" x2="860" y2="124" stroke="#1b2033" stroke-width="2" marker-end="url(#a)" stroke-dasharray="7 5"/>
+<rect x="40" y="384" width="280" height="78" rx="12" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2.2"/>
+<text x="180" y="414" font-size="17" font-weight="700" fill="#2b8a3e" text-anchor="middle">MFE Catálogo · Vue 3</text>
+<text x="180" y="440" font-size="15" font-weight="400" fill="#495057" text-anchor="middle">listado · búsqueda · detalle</text>
+<rect x="360" y="384" width="280" height="78" rx="12" fill="#fff0f6" stroke="#a61e4d" stroke-width="2.2"/>
+<text x="500" y="414" font-size="17" font-weight="700" fill="#a61e4d" text-anchor="middle">MFE Carrito · Svelte 5</text>
+<text x="500" y="440" font-size="15" font-weight="400" fill="#495057" text-anchor="middle">carrito · checkout · widget badge</text>
+<rect x="680" y="384" width="280" height="78" rx="12" fill="#fff4e6" stroke="#d9480f" stroke-width="2.2"/>
+<text x="820" y="414" font-size="17" font-weight="700" fill="#d9480f" text-anchor="middle">MFE Cuenta · Lit 3</text>
+<text x="820" y="440" font-size="15" font-weight="400" fill="#495057" text-anchor="middle">login · perfil · pedidos · userMenu</text>
+<line x1="388.0" y1="322" x2="180" y2="382" stroke="#1b2033" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="500.0" y1="322" x2="500" y2="382" stroke="#1b2033" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="612.0" y1="322" x2="820" y2="382" stroke="#1b2033" stroke-width="2.2" marker-end="url(#a)"/>
+<rect x="140" y="508" width="720" height="66" rx="33" fill="#f3f0ff" stroke="#5f3dc4" stroke-width="2.2"/>
+<text x="500" y="536" font-size="18" font-weight="700" fill="#5f3dc4" text-anchor="middle">Event Bus · @novamarket/contracts</text>
+<text x="500" y="560" font-size="15" font-weight="400" fill="#495057" text-anchor="middle">CustomEvent sobre window · eventos tipados · retenidos · versionados (SemVer)</text>
+<line x1="180" y1="462" x2="237.6" y2="506" stroke="#5f3dc4" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<line x1="500" y1="462" x2="500" y2="506" stroke="#5f3dc4" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<line x1="820" y1="462" x2="762.4" y2="506" stroke="#5f3dc4" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<path d="M248,290 L26,290 L26,541 L138,541" fill="none" stroke="#5f3dc4" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/>
+<rect x="111.19999999999999" y="145" width="207.60000000000002" height="25" rx="5" fill="#fff" stroke="#dee2e6"/><text x="215" y="163" font-size="16" font-weight="700" fill="#1c3d8f" text-anchor="middle">① fetch del manifiesto</text>
+<rect x="492.2" y="145" width="295.6" height="25" rx="5" fill="#fff" stroke="#dee2e6"/><text x="640" y="163" font-size="16" font-weight="700" fill="#1c3d8f" text-anchor="middle">② import() dinámico (ESM nativo)</text>
+<rect x="378.6" y="340" width="242.8" height="25" rx="5" fill="#fff" stroke="#dee2e6"/><text x="500" y="358" font-size="16" font-weight="700" fill="#1c3d8f" text-anchor="middle">③ mount / update / unmount</text>
+</svg>

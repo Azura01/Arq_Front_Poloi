@@ -1,0 +1,49 @@
+# Pipeline reutilizable: cada microfrontend lo invoca con su workspace.
+# Garantiza los mismos quality gates para todos los equipos (gobernanza) sin acoplar sus despliegues.
+name: Remote pipeline (reutilizable)
+
+on:
+  workflow_call:
+    inputs:
+      workspace:
+        required: true
+        type: string
+      app-dir:
+        required: true
+        type: string
+      max-gzip-kb:
+        required: false
+        type: number
+        default: 50
+
+jobs:
+  build-test-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - name: Typecheck
+        run: npm run typecheck -w ${{ inputs.workspace }}
+      - name: Fronteras y tokens (fitness functions)
+        run: npm run fitness
+      - name: Pruebas (incluye la prueba de contrato del remoto)
+        run: npm test -w ${{ inputs.workspace }}
+      - name: Build
+        run: npm run build -w ${{ inputs.workspace }}
+      - name: Presupuesto de tamaño (gzip)
+        run: |
+          size=$(gzip -c ${{ inputs.app-dir }}/dist/remoteEntry.js | wc -c)
+          kb=$((size / 1024))
+          echo "remoteEntry.js = ${kb} kB gzip (máx ${{ inputs.max-gzip-kb }} kB)"
+          test "$kb" -le "${{ inputs.max-gzip-kb }}"
+      - name: Publicar artefacto versionado
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ inputs.workspace }}-${{ github.sha }}
+          path: ${{ inputs.app-dir }}/dist
+      # Despliegue real (ejemplo): aws s3 sync dist s3://novamarket-mfe/<dominio>/<sha>/
+      # y actualización del mfe-manifest.json del ambiente correspondiente.

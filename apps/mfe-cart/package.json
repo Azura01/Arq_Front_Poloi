@@ -1,0 +1,24 @@
+{
+  "name": "@novamarket/mfe-cart",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Microfrontend del dominio Carrito y Checkout (Svelte 5): carrito, totales, confirmación de pedido y badge.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --mode development && concurrently -k \"vite build --watch --mode development\" \"vite preview\"",
+    "dev:standalone": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "svelte-check --tsconfig ./tsconfig.json --fail-on-warnings"
+  },
+  "dependencies": {
+    "@novamarket/contracts": "*",
+    "svelte": "^5.0.0"
+  },
+  "devDependencies": {
+    "@novamarket/design-tokens": "*",
+    "@sveltejs/vite-plugin-svelte": "^7.0.0",
+    "svelte-check": "^4.0.0"
+  }
+}

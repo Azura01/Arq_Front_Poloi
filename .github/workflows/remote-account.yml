@@ -1,0 +1,15 @@
+name: MFE Cuenta (Lit)
+
+on:
+  push:
+    branches: [main]
+    paths: ['apps/mfe-account/**', 'packages/**']
+  pull_request:
+    paths: ['apps/mfe-account/**', 'packages/**']
+
+jobs:
+  pipeline:
+    uses: ./.github/workflows/_remote-pipeline.yml
+    with:
+      workspace: '@novamarket/mfe-account'
+      app-dir: apps/mfe-account

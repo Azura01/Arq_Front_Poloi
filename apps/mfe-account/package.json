@@ -1,0 +1,22 @@
+{
+  "name": "@novamarket/mfe-account",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Microfrontend del dominio Cuenta (Lit 3 / Web Components): autenticación, perfil, historial de pedidos y menú de usuario.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite build --mode development && concurrently -k \"vite build --watch --mode development\" \"vite preview\"",
+    "dev:standalone": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "typecheck": "tsc -p tsconfig.json"
+  },
+  "dependencies": {
+    "@novamarket/contracts": "*",
+    "lit": "^3.0.0"
+  },
+  "devDependencies": {
+    "@novamarket/design-tokens": "*"
+  }
+}
