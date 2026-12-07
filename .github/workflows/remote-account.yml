@@ -3,9 +3,21 @@ name: MFE Cuenta (Lit)
 on:
   push:
     branches: [main]
-    paths: ['apps/mfe-account/**', 'packages/**']
+    paths:
+      [
+        'apps/mfe-account/**',
+        'packages/**',
+        '.github/workflows/remote-account.yml',
+        '.github/workflows/_remote-pipeline.yml',
+      ]
   pull_request:
-    paths: ['apps/mfe-account/**', 'packages/**']
+    paths:
+      [
+        'apps/mfe-account/**',
+        'packages/**',
+        '.github/workflows/remote-account.yml',
+        '.github/workflows/_remote-pipeline.yml',
+      ]
 
 jobs:
   pipeline:

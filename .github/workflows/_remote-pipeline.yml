@@ -40,10 +40,13 @@ jobs:
           kb=$((size / 1024))
           echo "remoteEntry.js = ${kb} kB gzip (máx ${{ inputs.max-gzip-kb }} kB)"
           test "$kb" -le "${{ inputs.max-gzip-kb }}"
+      - name: Nombre del artefacto (sin "/" ni "@", no permitidos por GitHub)
+        id: artifact
+        run: echo "name=$(basename '${{ inputs.app-dir }}')-${{ github.sha }}" >> "$GITHUB_OUTPUT"
       - name: Publicar artefacto versionado
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ inputs.workspace }}-${{ github.sha }}
+          name: ${{ steps.artifact.outputs.name }}
           path: ${{ inputs.app-dir }}/dist
       # Despliegue real (ejemplo): aws s3 sync dist s3://novamarket-mfe/<dominio>/<sha>/
       # y actualización del mfe-manifest.json del ambiente correspondiente.

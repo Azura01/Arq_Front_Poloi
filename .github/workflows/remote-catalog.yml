@@ -3,9 +3,21 @@ name: MFE Catálogo (Vue)
 on:
   push:
     branches: [main]
-    paths: ['apps/mfe-catalog/**', 'packages/**']
+    paths:
+      [
+        'apps/mfe-catalog/**',
+        'packages/**',
+        '.github/workflows/remote-catalog.yml',
+        '.github/workflows/_remote-pipeline.yml',
+      ]
   pull_request:
-    paths: ['apps/mfe-catalog/**', 'packages/**']
+    paths:
+      [
+        'apps/mfe-catalog/**',
+        'packages/**',
+        '.github/workflows/remote-catalog.yml',
+        '.github/workflows/_remote-pipeline.yml',
+      ]
 
 jobs:
   pipeline:

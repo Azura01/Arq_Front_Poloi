@@ -3,9 +3,21 @@ name: MFE Carrito (Svelte)
 on:
   push:
     branches: [main]
-    paths: ['apps/mfe-cart/**', 'packages/**']
+    paths:
+      [
+        'apps/mfe-cart/**',
+        'packages/**',
+        '.github/workflows/remote-cart.yml',
+        '.github/workflows/_remote-pipeline.yml',
+      ]
   pull_request:
-    paths: ['apps/mfe-cart/**', 'packages/**']
+    paths:
+      [
+        'apps/mfe-cart/**',
+        'packages/**',
+        '.github/workflows/remote-cart.yml',
+        '.github/workflows/_remote-pipeline.yml',
+      ]
 
 jobs:
   pipeline:
