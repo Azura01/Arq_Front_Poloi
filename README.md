@@ -8,6 +8,8 @@ Prototipo funcional de la **Entrega 3 — Evolución arquitectónica del Front-E
 
 **▶ Demo en línea:** <https://azura01.github.io/Arq_Front_Poloi/> (ambiente `github-pages`, sin instalar nada)
 
+**🎬 Video de demostración:** <https://youtu.be/3WA8OvZS6tU>
+
 NovaMarket es una tienda en línea cuyo front-end monolítico se divide en **tres dominios de negocio
 independientes** más un **App Shell**. Cada uno usa un stack distinto, se compila y se despliega por
 separado, y se integra **en el navegador, en tiempo de ejecución**, mediante un contrato común.
