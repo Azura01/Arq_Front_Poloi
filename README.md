@@ -57,11 +57,12 @@ npm run lint         # ESLint + Prettier
 npm run typecheck    # tsc, vue-tsc y svelte-check (modo estricto)
 npm run fitness      # funciones de aptitud: fronteras entre apps y colores solo desde tokens
 npm test             # 65 pruebas unitarias, de componentes y de contrato (Vitest)
-npm run e2e          # 5 pruebas end-to-end con Playwright sobre los 4 despliegues
+npm run e2e          # 5 pruebas end-to-end en Firefox sobre los 4 despliegues
 npm run verify       # lint + fitness + typecheck + test + build + presupuesto de tamaño
 ```
 
-> Para el E2E, la primera vez ejecuta `npx playwright install chromium`.
+> Para el E2E, la primera vez ejecuta `npx playwright install firefox`. Playwright usa su propia versión de
+> prueba de Firefox; no modifica el Firefox que ya tengas instalado.
 
 ---
 

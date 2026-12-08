@@ -7,7 +7,7 @@
  */
 import { mkdirSync } from 'node:fs';
 import { join, resolve } from 'node:path';
-import { chromium } from '@playwright/test';
+import { firefox } from '@playwright/test';
 
 /** remoteEntry del dominio Carrito, tanto en local (:5175) como en GitHub Pages (/mfe/cart/). */
 const isCartEntry = (url) =>
@@ -18,7 +18,7 @@ const BASE = (process.argv[2] ?? 'http://localhost:5173').replace(/\/$/, '');
 const OUT = resolve(import.meta.dirname, '../../docs/img');
 mkdirSync(OUT, { recursive: true });
 
-const browser = await chromium.launch();
+const browser = await firefox.launch();
 const context = await browser.newContext({
   viewport: { width: 1280, height: 800 },
   deviceScaleFactor: 2,

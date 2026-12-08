@@ -14,12 +14,8 @@ export default defineConfig({
   use: {
     baseURL: 'http://localhost:5173',
     trace: 'retain-on-failure',
-    // Opcional: usar un Chrome/Chromium ya instalado (PW_CHROMIUM_PATH=/ruta/chrome npm run e2e)
-    launchOptions: process.env.PW_CHROMIUM_PATH
-      ? { executablePath: process.env.PW_CHROMIUM_PATH }
-      : {},
   },
-  projects: [{ name: 'chromium', use: { ...devices['Desktop Chrome'] } }],
+  projects: [{ name: 'firefox', use: { ...devices['Desktop Firefox'] } }],
   webServer: {
     command: 'npm run start',
     url: 'http://localhost:5176/remoteEntry.js',
